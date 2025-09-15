@@ -1,0 +1,16 @@
+*{
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+div{
+    padding-top:100px;
+    width:30%;
+    margin: 0 auto;
+    
+}
+
+button{
+    margin-bottom:50px;
+    margin-left:50px;
+}
